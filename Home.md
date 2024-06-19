@@ -4,10 +4,10 @@ Welcome to the GMC wiki!
 
 #Index
 1. [Overview](#Overview)
-2. [Quickstart](Quickstart)
-3. [Detailed Guide](Detailed Guide)
-4. [GMC Server](GMC Server)
-5. [FAQ](FAQ)
+2. [Quickstart](#Quickstart)
+3. [Detailed Guide](#Detailed Guide)
+4. [GMC Server](#GMC Server)
+5. [FAQ](#FAQ)
 
 ## Overview
 The Generic Multiplayer Connector (GMC) is a networking library designed to simplify communication between network clients (e.g. games, apps) with the minimum of code.  At the simplest level, only 4 lines of code are required to connect a client and broadcast/receive data.  Any data broadcastby any client is automatically received by every other client in the same game.
