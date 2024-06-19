@@ -5,8 +5,8 @@ Welcome to the GMC wiki!
 #Index
 1. [Overview](#Overview)
 2. [Quickstart](#Quickstart)
-3. [Detailed Guide](#Detailed_Guide)
-4. [GMC Server](#GMC_Server)
+3. [Detailed Guide](#Detailed-Guide)
+4. [GMC Server](#GMC-Server)
 5. [FAQ](#FAQ)
 
 ## Overview
